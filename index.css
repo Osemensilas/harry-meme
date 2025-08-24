@@ -1,0 +1,694 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Foundation:wght@400..700&family=Quicksand:wght@300..700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: max-content;
+    width: 100vw;
+    overflow-x: hidden;
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+
+/*Header Begins*/
+
+#header {
+    height: 80px;
+    width: 100vw;
+    padding: 0 30px;
+}
+
+.header {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+}
+
+.header-logo img {
+    height: 40px;
+    width: 40px;
+    margin: 0 10px 0 0;
+}
+
+.header-logo h2 {
+    color: #3d3dfa;
+}
+
+.header-left {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-nav-container a {
+    color: #3d3dfa;
+    margin: 0 0 0 10px;
+    text-decoration: none;
+    font-weight: 400;
+    transition: 0.3s ease;
+}
+
+.header-nav-container a:hover {
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.header-buy-now-container a {
+    padding: 15px 25px;
+    background: #3d3dfa;
+    color: #ffffff;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+
+/*Header Ends*/
+
+
+/*Hero Begins*/
+
+#hero {
+    height: 110vh;
+    width: 100vw;
+    background: #181717;
+}
+
+.hero {
+    height: calc(100% - 80px);
+    width: 100%;
+}
+
+.hero-top {
+    height: 80%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+.hero-top-right {
+    width: 100%;
+    height: max-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-talk-container {
+    height: max-content;
+    width: max-content;
+}
+
+.hero-talk-header {
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.hero-talk-header h2 {
+    font-size: 45px;
+    font-weight: 500;
+    color: #3d3dfa;
+    font-style: italic;
+}
+
+.hero-talk-paragragh {
+    width: 100%;
+    height: max-content;
+    padding: 10px 0;
+}
+
+.hero-talk-paragragh p {
+    color: #3d3dfa;
+    font-weight: 400;
+    font-size: 30px;
+    font-style: italic;
+}
+
+.hero-top-left {
+    height: 60%;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image-container {
+    height: 200px;
+    width: 350px;
+}
+
+.hero-image-container img {
+    height: 100%;
+    width: 100%;
+}
+
+.hero-bottom {
+    height: 20%;
+    width: 100%;
+}
+
+.hero-social-container {
+    height: 50%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-social {
+    height: 100%;
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.hero-social img {
+    height: 40px;
+    width: 40px;
+}
+
+.hero-token-container {
+    height: 50%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-token {
+    padding: 10px;
+    background: #3d3dfa;
+    border-radius: 10px;
+}
+
+
+/*Hero Ends*/
+
+
+/*About Begins*/
+
+#about {
+    height: 100vh;
+    width: 100vw;
+    background: #ffffff;
+}
+
+.about {
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+
+.about-left {
+    height: 100%;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-left img {
+    height: 80%;
+    width: 60%;
+}
+
+.about-right {
+    height: 100%;
+    width: 50%;
+    padding: 0 40px 0 0;
+}
+
+.about-right-header {
+    height: 200px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-right-header h2 {
+    font-size: 45px;
+    font-weight: 300;
+    color: #181717;
+}
+
+.about-right-description p {
+    text-align: center;
+    font-weight: 400;
+}
+
+
+/*About Ends*/
+
+
+/*How to Buy begins*/
+
+#how {
+    height: max-content;
+    width: 100vw;
+    padding: 0 30px;
+    background: #181717;
+}
+
+.how {
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+
+.how-to-buy-right {
+    width: 50%;
+    height: max-content;
+}
+
+.how-major-header {
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.how-major-header h1 {
+    color: white;
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.how-talk-container {
+    height: max-content;
+    width: 100%;
+    margin: 0 0 10px 0;
+}
+
+.how-talk-header {
+    height: max-content;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.how-talk-header h2 {
+    color: #ffffff;
+    font-weight: 400;
+    font-size: 30px;
+}
+
+.how-talk-paragraph {
+    height: max-content;
+    width: 100%;
+}
+
+.how-talk-paragraph p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.how-to-buy-left {
+    height: 700px;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.how-img-container {
+    height: 55%;
+    width: 60%;
+}
+
+.how-img-container img {
+    height: 100%;
+    width: 100%;
+}
+
+
+/*How to buy Ends*/
+
+
+/*Memes Begins*/
+
+#memes {
+    position: relative;
+    height: 50vh;
+    width: 100vw;
+    background: white;
+}
+
+.memes {
+    height: 100%;
+    width: 100%;
+}
+
+.memes-header {
+    height: 30%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.memes-header h2 {
+    font-size: 50px;
+    font-weight: 400;
+    color: #181717;
+}
+
+.memes-container {
+    height: 70%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+}
+
+.meme {
+    height: 150px;
+    width: 150px;
+    cursor: pointer;
+}
+
+.meme img {
+    height: 100%;
+    width: 100%;
+}
+
+.larger-img-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    display: none;
+    transition: 0.3s ease;
+}
+
+.larger-img-container.active {
+    display: block;
+    background: #ffffff;
+}
+
+.img-container-top {
+    height: 50px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+.img-container-top-right {
+    display: flex;
+    align-items: center;
+    color: #7a7979;
+}
+
+.img-container-top-right p {
+    color: #7a7979;
+}
+
+.cancel-container {
+    position: relative;
+    height: 25px;
+    width: 25px;
+    cursor: pointer;
+}
+
+.cancel {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 0;
+    width: 0;
+}
+
+.cancel::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -10px;
+    transform: rotate(-45deg);
+    height: 1px;
+    width: 20px;
+    background: #7a7979;
+}
+
+.cancel::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -10px;
+    transform: rotate(45deg);
+    height: 1px;
+    width: 20px;
+    background: #7a7979;
+}
+
+.img-container-bottom {
+    height: calc(100vh - 100px);
+    width: 100%;
+    display: flex;
+}
+
+.img-container-name {
+    height: 50px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.change-btn {
+    height: 100%;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.large-img-content {
+    display: none;
+    height: 100%;
+    width: calc(100% - 80px);
+}
+
+.large-img-content.active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.large-img-content img {
+    height: 400px;
+    width: 400px;
+}
+
+.prev-btn-container,
+.nxt-btn-container {
+    position: relative;
+    height: 30px;
+    width: 30px;
+    cursor: pointer;
+    display: block;
+    transition: 0.3s ease;
+}
+
+.prev-btn,
+.nxt-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 0;
+    width: 0;
+}
+
+.prev-btn-container.active,
+.nxt-btn-container.active {
+    display: none;
+}
+
+.prev-btn::after {
+    content: '';
+    position: absolute;
+    top: 7px;
+    left: -10px;
+    height: 1px;
+    width: 20px;
+    background: #7a7979;
+    transform: rotate(45deg);
+}
+
+.prev-btn::before {
+    content: '';
+    position: absolute;
+    top: -7px;
+    left: -10px;
+    height: 1px;
+    width: 20px;
+    background: #7a7979;
+    transform: rotate(-45deg);
+}
+
+.nxt-btn::after {
+    content: '';
+    position: absolute;
+    top: -7px;
+    left: -10px;
+    height: 1px;
+    width: 20px;
+    background: #7a7979;
+    transform: rotate(45deg);
+}
+
+.nxt-btn::before {
+    content: '';
+    position: absolute;
+    top: 7px;
+    left: -10px;
+    height: 1px;
+    width: 20px;
+    background: #7a7979;
+    transform: rotate(-45deg);
+}
+
+.img-container-name p {
+    display: none;
+    transition: 0.3s ease;
+}
+
+.img-container-name p.active {
+    display: block;
+}
+
+
+/*Memes End*/
+
+
+/*Footer Begins*/
+
+#footer {
+    height: 50vh;
+    width: 100vw;
+}
+
+.footer {
+    height: 100%;
+    width: 100%;
+}
+
+.footer-top {
+    height: 50%;
+    width: 100%;
+    background: #181717;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.footer-logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.footer-logo-container img {
+    height: 40px;
+    width: 40px;
+    margin: 0 10px 0 0;
+}
+
+.footer-logo-container h2 {
+    color: #3d3dfa;
+    font-size: 35px;
+    font-weight: 500;
+}
+
+.top-bottom {
+    height: 50%;
+    width: 100%;
+    background: #181717;
+}
+
+.top-bottom-top {
+    height: 50%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.top-bottom-top p {
+    text-align: center;
+    color: #ffffff;
+}
+
+.top-bottom-bottom {
+    height: 50%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.top-bottom-bottom p {
+    color: #ffffff;
+    font-size: 10px;
+}
+
+
+/*Footer Ends*/
+
+
+/*Footer Ends*/
+
+
+/*Footer Ends*/
+
+.top-bottom-bottom {
+    height: 50%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.top-bottom-bottom p {
+    color: #ffffff;
+    font-size: 10px;
+}
+
+
+/*Footer Ends*/
+
+
+/*Footer Ends*/
+
+
+/*Footer Ends*/

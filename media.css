@@ -1,0 +1,132 @@
+@media only screen and (max-width: 1000px) {
+    .header-left {
+        width: 60%;
+    }
+    .about-left img {
+        height: 300px;
+        width: 300px;
+    }
+    #about {
+        height: 50vh;
+        width: 100vw;
+        background: #ffffff;
+    }
+    .how-to-buy-left {
+        height: 800px;
+    }
+    .how-img-container {
+        height: 60%;
+        width: 90%;
+    }
+    .how-talk-paragraph p {
+        font-weight: 700;
+    }
+}
+
+@media only screen and (max-width: 900px) {
+    .header-left {
+        width: 60%;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    #header {
+        height: 160px;
+        padding: 0 20px;
+    }
+    .header {
+        flex-direction: column;
+    }
+    .header-right {
+        height: 50%;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+    }
+    .header-left {
+        width: 100%;
+        height: 50%;
+    }
+    .header-buy-now-container a {
+        padding: 10px 15px;
+    }
+    .header-nav-container a {
+        margin: 0 0 0 4px;
+    }
+    .hero {
+        height: calc(100% - 160px);
+    }
+    .hero-top {
+        flex-direction: column;
+    }
+    .hero-top-right {
+        width: 100%;
+    }
+    .hero-talk-header h2 {
+        font-size: 40px;
+    }
+    .hero-talk-header {
+        height: 60px;
+    }
+    .hero-talk-paragragh p {
+        font-size: 25px;
+    }
+    .hero-image-container {
+        height: 180px;
+        width: 100%;
+    }
+    .hero-social-container {
+        height: 40%;
+    }
+    p.hero-token {
+        text-align: center;
+        font-size: 14px;
+        padding: 2px;
+    }
+    #about {
+        height: max-content;
+    }
+    .about {
+        flex-direction: column;
+    }
+    .about-left {
+        height: 100%;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px 0;
+    }
+    .about-right {
+        width: 100%;
+        padding: 0;
+    }
+    .about-right-header {
+        height: 80px;
+    }
+    .about-right-description {
+        margin: 0 0 20px 0;
+    }
+    #memes {
+        height: max-content;
+        padding: 0 0 10px 0;
+    }
+    .memes-container {
+        height: max-content;
+        grid-template-rows: repeat(4, 1fr);
+        grid-template-columns: none;
+    }
+    .meme {
+        height: 250px;
+        width: 250px;
+        cursor: pointer;
+        padding: 10px 0;
+    }
+    .how-to-buy-left {
+        display: none;
+    }
+    .how-to-buy-right {
+        width: 100%;
+    }
+}
